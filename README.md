@@ -1,4 +1,4 @@
-you may be need some packages
+may be you need some packages
 
 
 pip install Pillow
